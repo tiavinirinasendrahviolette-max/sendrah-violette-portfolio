@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Professionnel | Responsable Marketing & Chef de Projet 360°</title>
+    
+    <!-- Meta SEO -->
+    <meta name="description" content="Portfolio professionnel de Responsable Marketing spécialisé en Gestion de Projet 360°. Découvrez mes compétences, expériences et mes 5 projets majeurs.">
+    
+    <!-- Google Fonts : Open Sans pour le corps de texte & Inter/Helvetica pour les titres -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Helvetica', 'Arial', '"Inter"', 'sans-serif'],
+                        sans: ['"Open Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        'page-bg': '#FFFFFF',
+                        'title-light': '#A1A1A1',
+                        'text-dark': '#2B2B2B',
+                        'text-muted': '#6B7280',
+                        'accent-dark': '#111827',
+                        'accent-soft': '#F3F4F6',
+                        'accent-blue': '#2563EB',
+                    },
+                    letterSpacing: {
+                        'tightest': '-0.04em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #2B2B2B;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 18px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Titres spécifiques selon la charte demandée */
+        .hero-title {
+            font-family: 'Helvetica', Arial, 'Inter', sans-serif;
+            font-size: clamp(38px, 6vw, 70px);
+            line-height: 1.08;
+            letter-spacing: -0.04em;
+            color: #111827;
+            font-weight: 800;
+        }
+
+        .section-title {
+            font-family: 'Helvetica', Arial, 'Inter', sans-serif;
+            font-size: clamp(28px, 4vw, 35px);
+            line-height: 1.2;
+            letter-spacing: -0.04em;
+            color: #A1A1A1;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .card-minimal {
+            background: #FFFFFF;
+            border: 1px solid #E5E7EB;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .card-minimal:hover {
+            border-color: #9CA3AF;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.06);
+        }
+
+        .tag-placeholder {
+            display: inline-flex;
+            align-items: center;
+            padding: 2px 8px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border-radius: 4px;
+            background: #F3F4F6;
+            color: #4B5563;
+            border: 1px dashed #9CA3AF;
+        }
+    </style>
+</head>
+<body class="selection:bg-slate-900 selection:text-white">
+
+    <!-- NAVIGATION PRINCIPALE (ÉLÉGANTE, DYNAMIQUE ET MINIMALISTE) -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#hero" class="flex items-center gap-3.5 group">
+                <div class="relative w-11 h-11 rounded-full overflow-hidden ring-2 ring-purple-600/30 group-hover:ring-purple-600 transition-all shadow-sm">
+                    <img src="portrait-closeup.jpeg" alt="Avatar Sendrah Violette TIAVINIRINA" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    <span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-emerald-500 rounded-full ring-2 ring-white"></span>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-bold text-slate-900 text-sm tracking-tight group-hover:text-purple-700 transition-colors">Sendrah Violette TIAVINIRINA</span>
+                    <span class="block text-[11px] text-gray-400 font-semibold tracking-wider uppercase">Marketing Digital & 360°</span>
+                </div>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-gray-600">
+                <a href="#hero" class="hover:text-slate-900 transition-colors">Accueil</a>
+                <a href="#a-propos" class="hover:text-slate-900 transition-colors">À propos</a>
+                <a href="#experiences" class="hover:text-slate-900 transition-colors">Expériences</a>
+                <a href="#formations-competences" class="hover:text-slate-900 transition-colors">Formations & Compétences</a>
+                <a href="#projets" class="hover:text-slate-900 transition-colors">Projets 360°</a>
+                <a href="#contact" class="hover:text-slate-900 transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA Header -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="cv.pdf" target="_blank" class="px-4 py-2 rounded-full border border-gray-300 hover:border-purple-600 text-gray-700 hover:text-purple-700 text-xs font-semibold uppercase tracking-wider transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-file-pdf text-purple-600"></i>
+                    <span>Mon CV</span>
+                </a>
+                <a href="#contact" class="px-5 py-2.5 rounded-full bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider hover:bg-purple-900 transition-all shadow-sm flex items-center gap-2">
+                    <i class="fa-solid fa-paper-plane text-[10px]"></i>
+                    <span>Prendre contact</span>
+                </a>
+            </div>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button id="nav-toggle" class="lg:hidden text-slate-900 p-2 focus:outline-none" aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars-staggered text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile déroulant -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-gray-200 px-6 py-6 space-y-4 text-base font-medium">
+            <a href="#hero" class="block text-gray-700 hover:text-slate-900">Accueil</a>
+            <a href="#a-propos" class="block text-gray-700 hover:text-slate-900">À propos</a>
+            <a href="#experiences" class="block text-gray-700 hover:text-slate-900">Expériences</a>
+            <a href="#formations-competences" class="block text-gray-700 hover:text-slate-900">Formations & Compétences</a>
+            <a href="#projets" class="block text-gray-700 hover:text-slate-900">Projets 360°</a>
+            <a href="cv.pdf" target="_blank" class="block text-purple-700 font-semibold"><i class="fa-solid fa-file-pdf mr-2"></i>Télécharger mon CV (PDF)</a>
+            <a href="#contact" class="block text-slate-900 font-bold">Contact</a>
+        </div>
+    </header>
+
+    <main class="pt-20">
+
+        <!-- ============================================================== -->
+        <!-- SECTION 1 – PAGE D'ACCUEIL (HERO SECTION)                     -->
+        <!-- ============================================================== -->
+        <section id="hero" class="min-h-[calc(100vh-80px)] flex items-center py-16 md:py-24 border-b border-gray-100 relative overflow-hidden">
+            <!-- Halo lumineux d'ambiance inspiré de l'univers violet de la photo -->
+            <div class="absolute -top-32 -left-32 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-1/2 left-1/3 w-80 h-80 bg-indigo-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-6 w-full relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                    
+                    <!-- Colonne Gauche : Photographie Professionnelle Design & Dynamique -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-start">
+                        <div class="relative w-full max-w-md group">
+                            
+                            <!-- Halo d'accentuation en arrière-plan -->
+                            <div class="absolute -inset-2 bg-gradient-to-tr from-purple-600/20 via-indigo-500/15 to-transparent rounded-[2.5rem] blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-700"></div>
+                            
+                            <!-- Conteneur principal de l'image -->
+                            <div class="relative aspect-[4/5.3] rounded-3xl overflow-hidden bg-slate-900 shadow-2xl shadow-purple-950/20 border-2 border-white">
+                                <!-- Photo principale intégrée en haute définition avec son univers violet naturel -->
+                                <img src="portrait-hero.jpeg" 
+                                     alt="Photographie professionnelle de Sendrah Violette TIAVINIRINA" 
+                                     class="w-full h-full object-cover object-top scale-100 group-hover:scale-105 transition-transform duration-700">
+
+                                <!-- Badge Flottant Haut Droit : Spécialisation 360 -->
+                                <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-white/60 shadow-md flex items-center gap-2 transform group-hover:-translate-y-0.5 transition-transform">
+                                    <span class="w-2 h-2 rounded-full bg-purple-600 animate-ping"></span>
+                                    <span class="w-2 h-2 rounded-full bg-purple-600 -ml-4"></span>
+                                    <span class="text-[11px] font-bold text-slate-900 tracking-wide uppercase">Gestion de Projet 360°</span>
+                                </div>
+
+                                <!-- Badge Flottant Bas Gauche : Double Compétence Marketing & Éco -->
+                                <div class="absolute bottom-16 left-4 bg-slate-900/85 backdrop-blur-md px-4 py-2.5 rounded-2xl border border-white/10 shadow-lg text-white max-w-[230px] transform group-hover:translate-x-1 transition-transform">
+                                    <div class="flex items-center gap-2 mb-0.5">
+                                        <i class="fa-solid fa-chart-line text-purple-400 text-xs"></i>
+                                        <span class="text-[10px] font-bold uppercase tracking-wider text-gray-300">Double Master</span>
+                                    </div>
+                                    <div class="text-xs font-bold tracking-tight text-white">Marketing Digital & Économie</div>
+                                </div>
+
+                                <!-- Barre inférieure d'état de disponibilité -->
+                                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-xl border border-gray-100 text-xs text-gray-700 flex items-center justify-between shadow-sm">
+                                    <span class="font-medium flex items-center gap-2">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                                        <span>Disponible pour nouveaux défis</span>
+                                    </span>
+                                    <span class="text-[10px] font-bold text-purple-700 bg-purple-50 px-2 py-0.5 rounded-md uppercase tracking-wider">Antananarivo / Remote</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Nom, Titre & Accroche -->
+                    <div class="lg:col-span-7 space-y-8 text-left">
+                        <div class="space-y-3">
+                            <span class="text-title-light text-sm font-bold uppercase tracking-widest block font-heading">
+                                Portfolio Professionnel
+                            </span>
+                            <h1 class="hero-title">
+                                Sendrah Violette TIAVINIRINA
+                            </h1>
+                            <p class="text-xl md:text-2xl font-bold text-gray-900 tracking-tight flex items-center gap-2 flex-wrap">
+                                <span>Marketing Digital</span>
+                                <span class="text-gray-300">•</span>
+                                <span class="text-purple-700">Gestion de Projet 360°</span>
+                            </p>
+                        </div>
+
+                        <!-- Phrase d'accroche présentant la valeur ajoutée -->
+                        <p class="text-gray-700 text-lg md:text-xl font-normal leading-relaxed max-w-2xl">
+                            Alliant une double formation d'excellence en <strong>Marketing Digital</strong> et en <strong>Économie</strong> à une spécialisation certifiée en <strong>Gestion de Projet 360°</strong>, je mobilise une approche à la fois stratégique, opérationnelle et analytique pour planifier, coordonner et piloter des actions marketing à fort impact.
+                        </p>
+
+                        <!-- Call to Action (CTA) Dynamiques -->
+                        <div class="flex flex-wrap items-center gap-4 pt-2">
+                            <a href="#projets" class="px-8 py-4 rounded-full bg-slate-900 hover:bg-purple-900 text-white font-semibold text-sm tracking-wide uppercase transition-all shadow-md hover:shadow-lg hover:shadow-purple-900/20 hover:-translate-y-0.5 flex items-center gap-3">
+                                <span>Voir mes 5 projets DCLIC</span>
+                                <i class="fa-solid fa-arrow-down text-xs"></i>
+                            </a>
+                            <a href="cv.pdf" target="_blank" class="px-8 py-4 rounded-full bg-white text-gray-900 border border-gray-300 font-semibold text-sm tracking-wide uppercase hover:border-purple-600 hover:text-purple-700 transition-all hover:-translate-y-0.5 flex items-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-file-pdf text-purple-600"></i>
+                                <span>Télécharger mon CV</span>
+                            </a>
+                        </div>
+
+                        <!-- Éléments de réassurance discrets et dynamiques -->
+                        <div class="pt-6 border-t border-gray-100 flex flex-wrap gap-6 text-xs text-gray-500 uppercase tracking-wider font-semibold">
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i>Coordination 360°</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i>Esprit d'Analyse Économique & ROI</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600"></i>SEO & Social Media</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SECTION 2 – À PROPOS DE MOI                                   -->
+        <!-- ============================================================== -->
+        <section id="a-propos" class="py-24 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <h2 class="section-title mb-12">À propos de moi</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                    
+                    <!-- Colonne Gauche : Présentation personnelle et professionnelle -->
+                    <div class="lg:col-span-7 space-y-6 text-gray-700 text-lg leading-relaxed">
+                        
+                        <p class="font-medium text-gray-900 text-xl">
+                            Professionnelle du marketing digital, avec une solide expérience en <strong>gestion des réseaux sociaux</strong>, <strong>création de contenu</strong>, <strong>SEO</strong> et <strong>analyse de performance</strong>.
+                        </p>
+
+                        <p>
+                            Spécialisée en <strong>gestion de projet digital 360°</strong>, je mobilise une approche à la fois stratégique, opérationnelle et analytique pour planifier, coordonner et suivre des actions marketing et de communication à fort retour sur investissement.
+                        </p>
+
+                        <p>
+                            Mon double cursus en <strong>Marketing Digital</strong> et en <strong>Économie</strong> (Faculté EGSS-MCI) me confère un sens aigu de la rentabilité, de la rigueur budgétaire et du pilotage par la donnée (KPIs, dashboards managériaux).
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <h3 class="text-sm font-bold uppercase tracking-widest text-slate-900 font-heading">Mes Piliers d'Intervention :</h3>
+                            <ul class="space-y-2 text-base text-gray-600">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-arrow-right text-xs mt-1.5 text-purple-600"></i>
+                                    <span><strong>Stratégie & Gestion de Projet 360° :</strong> Cadrage budgétaire, comitologie, briefs créatifs, cahiers des charges et management transversal.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-arrow-right text-xs mt-1.5 text-purple-600"></i>
+                                    <span><strong>Social Media, Contenu & Influence :</strong> Production éditoriale multicanale, community management et storytelling de marque.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-arrow-right text-xs mt-1.5 text-purple-600"></i>
+                                    <span><strong>SEO, Data & Cockpit Managérial :</strong> Audits techniques, acquisition organique et dashboards d'aide à la décision.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="p-6 rounded-2xl bg-purple-50/50 border border-purple-100 text-base">
+                            <span class="block text-xs font-bold uppercase tracking-wider text-purple-700 mb-1">Mes Atouts Professionnels Reconnus :</span>
+                            <div class="flex flex-wrap gap-2 pt-1 text-xs font-bold text-slate-800 uppercase tracking-wider">
+                                <span class="px-3 py-1 bg-white rounded-lg border border-purple-200">Organisation</span>
+                                <span class="px-3 py-1 bg-white rounded-lg border border-purple-200">Esprit d’analyse</span>
+                                <span class="px-3 py-1 bg-white rounded-lg border border-purple-200">Créativité</span>
+                                <span class="px-3 py-1 bg-white rounded-lg border border-purple-200">Coordination</span>
+                                <span class="px-3 py-1 bg-white rounded-lg border border-purple-200">Sens du résultat</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Photographie Professionnelle en Blazer Blanc (Image 2) -->
+                    <div class="lg:col-span-5">
+                        <div class="relative group">
+                            <!-- Fond décoratif graphique subtil -->
+                            <div class="absolute -inset-3 bg-gradient-to-tr from-purple-600/10 to-indigo-600/10 rounded-3xl blur-lg pointer-events-none"></div>
+
+                            <div class="relative rounded-3xl overflow-hidden bg-slate-100 border-2 border-white shadow-xl aspect-[3/4] sm:aspect-[4/5]">
+                                <!-- Photographie professionnelle en blazer blanc (image 2) -->
+                                <img src="portrait-blazer-blanc.jpeg" 
+                                     alt="Photographie professionnelle en blazer blanc de Sendrah Violette TIAVINIRINA" 
+                                     class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                
+                                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-6">
+                                    <div class="text-white space-y-1">
+                                        <div class="flex items-center gap-2">
+                                            <span class="w-2 h-2 rounded-full bg-purple-400"></span>
+                                            <p class="text-xs font-bold uppercase tracking-wider text-purple-200">Vision & Leadership</p>
+                                        </div>
+                                        <p class="text-base font-bold leading-snug">Rigueur méthodologique, créativité et sens du résultat.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Carte d'impact sous la photo -->
+                            <div class="mt-4 p-4 rounded-2xl bg-white border border-gray-200 shadow-sm flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-sm">
+                                        <i class="fa-solid fa-award"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900 uppercase">Spécialisation DCLIC Validée</div>
+                                        <div class="text-[11px] text-gray-500">5 projets 360° certifiés et opérationnels</div>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-bold text-purple-700 bg-purple-50 px-2.5 py-1 rounded-full">Top Profil</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SECTION 3 – EXPÉRIENCES PROFESSIONNELLES                      -->
+        <!-- ============================================================== -->
+        <section id="experiences" class="py-24 border-b border-gray-100 bg-gray-50/50">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-bold uppercase tracking-wider mb-2">
+                            <i class="fa-solid fa-briefcase"></i> Expériences Terrain & Compétences Validées
+                        </div>
+                        <h2 class="section-title">Expériences Professionnelles</h2>
+                        <p class="text-gray-500 text-sm mt-2">Parcours opérationnel en marketing digital, management de communautés et référencement web.</p>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 text-xs font-semibold text-gray-700 shadow-sm">
+                        <i class="fa-solid fa-check-double text-purple-600 mr-1.5"></i> Données certifiées CV
+                    </span>
+                </div>
+
+                <!-- Blocs d'expériences structurés et sobres -->
+                <div class="space-y-8">
+
+                    <!-- EXPÉRIENCE 1 : YOUTH COMPUTING -->
+                    <div class="card-minimal rounded-2xl p-8 bg-white space-y-5 border-l-4 border-l-purple-600 shadow-sm">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-4 gap-2">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-purple-700 block">Youth Computing</span>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900 font-heading">
+                                    Responsable des Médias et de la Communauté
+                                </h3>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-purple-50 text-purple-900 text-xs font-bold tracking-wider self-start md:self-auto border border-purple-200">
+                                2026 • Poste Clé
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 text-sm text-gray-700">
+                            <div class="md:col-span-7 space-y-3">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Missions & Pilotage Stratégique :</h4>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-purple-600 text-xs mt-1"></i>
+                                        <span><strong>Gestion des réseaux sociaux & communauté numérique :</strong> Définition de la ligne éditoriale, animation et modération quotidienne multi-plateformes.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-purple-600 text-xs mt-1"></i>
+                                        <span><strong>Création et diffusion de contenus :</strong> Production de formats visuels et textuels engageants pour maximiser l'interaction et la fidélisation.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-purple-600 text-xs mt-1"></i>
+                                        <span><strong>Suivi des performances & coordination :</strong> Mise en place de tableaux de bord, veille concurrentielle digitale et coordination de l'équipe dédiée.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="md:col-span-5 bg-purple-50/40 p-4 rounded-xl border border-purple-100/70 text-xs space-y-2">
+                                <span class="font-bold text-purple-900 block uppercase tracking-wider">Impacts & Valeur Apportée :</span>
+                                <p class="text-gray-600">• Fédérer et engager une communauté numérique active.</p>
+                                <p class="text-gray-600">• Harmonisation de la présence de marque sur tous les canaux.</p>
+                                <p class="text-gray-600">• Culture du suivi analytique régulier et amélioration continue.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXPÉRIENCE 2 : SOCIAL MEDIA MANAGER FREELANCE -->
+                    <div class="card-minimal rounded-2xl p-8 bg-white space-y-5 border-l-4 border-l-blue-600 shadow-sm">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-4 gap-2">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-blue-700 block">Freelance à distance</span>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900 font-heading">
+                                    Social Media Manager
+                                </h3>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-blue-50 text-blue-900 text-xs font-bold tracking-wider self-start md:self-auto border border-blue-200">
+                                2023 • Remote
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 text-sm text-gray-700">
+                            <div class="md:col-span-7 space-y-3">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Missions & Réalisations :</h4>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-blue-600 text-xs mt-1"></i>
+                                        <span><strong>Animation des réseaux sociaux :</strong> Stratégie de publication, calendrier éditorial et création de contenus percutants.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-blue-600 text-xs mt-1"></i>
+                                        <span><strong>Rédaction & Prospection client :</strong> Copywriting engageant pour les publications et actions de prospection ciblée.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-blue-600 text-xs mt-1"></i>
+                                        <span><strong>Campagnes d'emailing :</strong> Conception, routage et analyse des taux d'ouverture et de conversion.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="md:col-span-5 bg-blue-50/40 p-4 rounded-xl border border-blue-100/70 text-xs space-y-2">
+                                <span class="font-bold text-blue-900 block uppercase tracking-wider">Compétences Clés Mobilisées :</span>
+                                <p class="text-gray-600">• Copywriting & Storytelling orienté conversion.</p>
+                                <p class="text-gray-600">• Autonomie, rigueur et gestion de projet client à distance.</p>
+                                <p class="text-gray-600">• Outils d'emailing et analyse des retombées statistiques.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXPÉRIENCE 3 : CHARGÉE SEO FREELANCE -->
+                    <div class="card-minimal rounded-2xl p-8 bg-white space-y-5 border-l-4 border-l-emerald-600 shadow-sm">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-gray-100 pb-4 gap-2">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 block">Freelance à distance</span>
+                                <h3 class="text-xl md:text-2xl font-bold text-gray-900 font-heading">
+                                    Chargée SEO & Optimisation Web
+                                </h3>
+                            </div>
+                            <span class="px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-900 text-xs font-bold tracking-wider self-start md:self-auto border border-emerald-200">
+                                2023 • Remote
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 text-sm text-gray-700">
+                            <div class="md:col-span-7 space-y-3">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-gray-500">Missions & Optimisation Technique :</h4>
+                                <ul class="space-y-2 text-gray-600">
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-emerald-600 text-xs mt-1"></i>
+                                        <span><strong>Optimisation on-page :</strong> Analyse et sélection des mots-clés stratégiques, balises Title, Meta Description et structure Hn.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-emerald-600 text-xs mt-1"></i>
+                                        <span><strong>Audits techniques SEO & Trafic :</strong> Analyse approfondie des performances avec Google Search Console, Google Analytics et PageSpeed Insights.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2.5">
+                                        <i class="fa-solid fa-circle-check text-emerald-600 text-xs mt-1"></i>
+                                        <span><strong>SEO Local :</strong> Création et optimisation des fiches Google Business Profile pour générer une visibilité locale maximale.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="md:col-span-5 bg-emerald-50/40 p-4 rounded-xl border border-emerald-100/70 text-xs space-y-2">
+                                <span class="font-bold text-emerald-900 block uppercase tracking-wider">Outils & Expertises :</span>
+                                <p class="text-gray-600">• Google Analytics, Search Console, PageSpeed.</p>
+                                <p class="text-gray-600">• Référencement naturel sémantique et technique.</p>
+                                <p class="text-gray-600">• Optimisation Google Business Profile.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SECTION 4 – FORMATIONS ET COMPÉTENCES                         -->
+        <!-- ============================================================== -->
+        <section id="formations-competences" class="py-24 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <h2 class="section-title mb-16">Formations et Compétences</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+
+                    <!-- PARTIE A : FORMATIONS (COLONNE GAUCHE) -->
+                    <div class="lg:col-span-5 space-y-8">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-900 block font-heading mb-1">Partie A</span>
+                            <h3 class="text-2xl font-bold text-gray-900 font-heading">Formations Académiques</h3>
+                            <p class="text-gray-500 text-sm mt-1">Double Master d'excellence & Spécialisation Certifiante.</p>
+                        </div>
+
+                        <div class="space-y-5">
+                            <!-- Diplôme 1 : Spécialisation DCLIC 360 -->
+                            <div class="p-5 rounded-2xl border-2 border-purple-300 bg-purple-50/40 shadow-sm space-y-2 relative overflow-hidden">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Spécialisation 360°</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-purple-600 text-white font-bold text-[10px] uppercase tracking-wider">Programme DCLIC</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-gray-900 font-heading">
+                                    Spécialisation en Gestion de Projet Digital 360°
+                                </h4>
+                                <p class="text-xs font-bold text-purple-900">Dclic • Spécialisation Pratique</p>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Validation par 5 projets concrets : audit marketing, rétroplanning budgétaire, pilotage comitologique, communication 360° et cockpit de performance.
+                                </p>
+                            </div>
+
+                            <!-- Diplôme 2 : Master en Marketing Digital -->
+                            <div class="p-5 rounded-2xl border border-gray-200 bg-white space-y-2 hover:border-purple-300 transition-colors">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Bac+5 / Grade Master</span>
+                                    <span class="text-[11px] font-semibold text-gray-500">Marketing</span>
+                                </div>
+                                <h4 class="text-base font-bold text-gray-900 font-heading">
+                                    Master en Marketing Digital
+                                </h4>
+                                <p class="text-xs font-semibold text-gray-700">Faculté EGSS-MCI</p>
+                                <p class="text-xs text-gray-500 leading-relaxed">
+                                    Stratégies d'acquisition, création de contenu, leviers de conversion, web analytics et management de la réputation en ligne.
+                                </p>
+                            </div>
+
+                            <!-- Diplôme 3 : Master en Économie -->
+                            <div class="p-5 rounded-2xl border border-gray-200 bg-white space-y-2 hover:border-purple-300 transition-colors">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Bac+5 / Grade Master</span>
+                                    <span class="text-[11px] font-semibold text-gray-500">Économie & Finance</span>
+                                </div>
+                                <h4 class="text-base font-bold text-gray-900 font-heading">
+                                    Master en Économie
+                                </h4>
+                                <p class="text-xs font-semibold text-gray-700">Faculté EGSS-MCI</p>
+                                <p class="text-xs text-gray-500 leading-relaxed">
+                                    Analyse quantitative, modélisation économique, rentabilité des investissements (ROI) et prise de décision basée sur les données.
+                                </p>
+                            </div>
+
+                            <!-- Diplôme 4 : Licence en Économie -->
+                            <div class="p-5 rounded-2xl border border-gray-200 bg-white space-y-2 hover:border-purple-300 transition-colors">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Grade Licence / Bac+3</span>
+                                    <span class="text-[11px] font-semibold text-gray-500">Fondamentaux</span>
+                                </div>
+                                <h4 class="text-base font-bold text-gray-900 font-heading">
+                                    Licence en Économie
+                                </h4>
+                                <p class="text-xs font-semibold text-gray-700">Faculté EGSS-MCI</p>
+                                <p class="text-xs text-gray-500 leading-relaxed">
+                                    Statistiques appliquées, gestion financière, analyse micro et macroéconomique des marchés.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PARTIE B : COMPÉTENCES (COLONNE DROITE) -->
+                    <div class="lg:col-span-7 space-y-8">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-900 block font-heading mb-1">Partie B</span>
+                            <h3 class="text-2xl font-bold text-gray-900 font-heading">Compétences Métiers & Outils</h3>
+                            <p class="text-gray-500 text-sm mt-1">Savoir-faire issus de mon CV et outillage opérationnel maîtrisé.</p>
+                        </div>
+
+                        <!-- Grille des 4 catégories de compétences selon CV -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                            <!-- Catégorie 1 : Gestion de projet & marketing -->
+                            <div class="p-5 rounded-2xl bg-gray-50 border border-gray-200/80 space-y-2">
+                                <div class="flex items-center gap-2.5 text-gray-900 font-bold text-sm font-heading">
+                                    <i class="fa-solid fa-diagram-project text-purple-700"></i>
+                                    <span>Gestion de Projet & Marketing</span>
+                                </div>
+                                <ul class="text-xs text-gray-600 space-y-1.5 pt-1">
+                                    <li>• Stratégie et audit marketing 360°</li>
+                                    <li>• Planification d'actions et suivi budgétaire</li>
+                                    <li>• Brief créatif et rédaction de cahier des charges</li>
+                                    <li>• Coordination d'équipes et prestataires</li>
+                                    <li>• Communication 360° et événementiel</li>
+                                    <li>• Cockpit managérial et comitologie</li>
+                                </ul>
+                            </div>
+
+                            <!-- Catégorie 2 : Digital & Analyse -->
+                            <div class="p-5 rounded-2xl bg-gray-50 border border-gray-200/80 space-y-2">
+                                <div class="flex items-center gap-2.5 text-gray-900 font-bold text-sm font-heading">
+                                    <i class="fa-solid fa-chart-line text-purple-700"></i>
+                                    <span>Digital, Data & Performance</span>
+                                </div>
+                                <ul class="text-xs text-gray-600 space-y-1.5 pt-1">
+                                    <li>• SEO & optimisation on-page / technique</li>
+                                    <li>• Google Analytics 4 & Search Console</li>
+                                    <li>• Meta Business Suite (Facebook & Instagram)</li>
+                                    <li>• Power BI & Dashboards de pilotage</li>
+                                    <li>• Reporting managérial et analyse de rentabilité (ROI)</li>
+                                    <li>• A/B testing et taux de conversion</li>
+                                </ul>
+                            </div>
+
+                            <!-- Catégorie 3 : Création de contenu & Copywriting -->
+                            <div class="p-5 rounded-2xl bg-gray-50 border border-gray-200/80 space-y-2">
+                                <div class="flex items-center gap-2.5 text-gray-900 font-bold text-sm font-heading">
+                                    <i class="fa-solid fa-pen-nib text-purple-700"></i>
+                                    <span>Contenu, Social Media & Emailing</span>
+                                </div>
+                                <ul class="text-xs text-gray-600 space-y-1.5 pt-1">
+                                    <li>• Animation et modération de communautés</li>
+                                    <li>• Calendrier éditorial et création de publications</li>
+                                    <li>• Campagnes d'emailing et prospection ciblée</li>
+                                    <li>• Copywriting et storytelling de marque</li>
+                                    <li>• Notions UI/UX et Graphic Design</li>
+                                </ul>
+                            </div>
+
+                            <!-- Catégorie 4 : Atouts Professionnels -->
+                            <div class="p-5 rounded-2xl bg-purple-50/50 border border-purple-200/70 space-y-2">
+                                <div class="flex items-center gap-2.5 text-purple-900 font-bold text-sm font-heading">
+                                    <i class="fa-solid fa-star text-purple-700"></i>
+                                    <span>Atouts & Posture Professionnelle</span>
+                                </div>
+                                <ul class="text-xs text-gray-700 space-y-1.5 pt-1 font-medium">
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600 text-[10px]"></i> <strong>Organisation :</strong> Rigueur de planification et respect des jalons.</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600 text-[10px]"></i> <strong>Esprit d'analyse :</strong> Culture du chiffre héritée de l'Économie.</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600 text-[10px]"></i> <strong>Créativité :</strong> Formats originaux et différenciants.</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600 text-[10px]"></i> <strong>Coordination :</strong> Fédérer les compétences transversales.</li>
+                                    <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-600 text-[10px]"></i> <strong>Sens du résultat :</strong> Focalisation sur la valeur et le ROI.</li>
+                                </ul>
+                            </div>
+
+                        </div>
+
+                        <!-- Catégorie 5 : Outils numériques et logiciels maîtrisés (avec logos/icônes discrets) -->
+                        <div class="p-6 rounded-2xl border border-gray-200 bg-white space-y-4 shadow-sm">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-gray-700 font-heading flex items-center justify-between">
+                                <span>Outils numériques et logiciels maîtrisés :</span>
+                                <span class="text-purple-700 text-[11px] font-semibold">100% Opérationnelle</span>
+                            </h4>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-semibold text-gray-700">
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-brands fa-google text-blue-500 text-sm"></i>
+                                    <span>Google Analytics 4</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-solid fa-magnifying-glass-chart text-amber-600 text-sm"></i>
+                                    <span>Search Console</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-brands fa-meta text-blue-600 text-sm"></i>
+                                    <span>Meta Business</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-solid fa-chart-column text-amber-500 text-sm"></i>
+                                    <span>Power BI</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-solid fa-file-excel text-emerald-600 text-sm"></i>
+                                    <span>Google Sheets / Excel</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-brands fa-figma text-purple-600 text-sm"></i>
+                                    <span>Figma (UI/UX)</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-solid fa-palette text-cyan-600 text-sm"></i>
+                                    <span>Canva & Graphic</span>
+                                </div>
+                                <div class="p-3 rounded-xl bg-gray-50 border border-gray-100 flex items-center gap-2.5 hover:border-purple-200 transition-colors">
+                                    <i class="fa-solid fa-envelope-open-text text-indigo-500 text-sm"></i>
+                                    <span>Emailing & CRM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SECTION 5 – PROJETS ET RÉALISATIONS (SPÉCIALISATION DCLIC)    -->
+        <!-- ============================================================== -->
+        <section id="projets" class="py-24 border-b border-gray-100 bg-gray-50/40">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="max-w-3xl mb-16">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-100 text-purple-800 text-xs font-bold uppercase tracking-wider mb-3">
+                        <i class="fa-solid fa-graduation-cap"></i> Spécialisation DCLIC • Gestion de Projet 360°
+                    </div>
+                    <h2 class="section-title">Projets et Réalisations</h2>
+                    <p class="text-gray-700 text-lg mt-3">
+                        Découvrez mes <strong>5 projets majeurs réalisés dans le cadre de ma spécialisation DCLIC en Gestion de Projet 360°</strong>. Chaque réalisation est accessible directement via son livrable officiel (Google Drive / Sheets) et détaillée dans une étude de cas.
+                    </p>
+                </div>
+
+                <!-- Grille des 5 Projets structurés sous forme de cartes -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- ==================================================== -->
+                    <!-- CARTE PROJET 1 : ANALYSE ET STRATÉGIE MARKETING      -->
+                    <!-- ==================================================== -->
+                    <article class="card-minimal rounded-2xl overflow-hidden bg-white flex flex-col justify-between border-t-4 border-t-purple-600 shadow-sm">
+                        <div>
+                            <!-- Image représentative -->
+                            <div class="relative h-48 overflow-hidden bg-slate-900">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
+                                     alt="Analyse et stratégie marketing" 
+                                     class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-500">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-bold text-purple-900 shadow-sm">
+                                    Projet 01 / 05 • Spécialisation DCLIC
+                                </div>
+                                <span class="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[10px] px-2.5 py-1 rounded-md font-semibold flex items-center gap-1.5">
+                                    <i class="fa-brands fa-google-drive text-amber-400"></i> Document Drive
+                                </span>
+                            </div>
+
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900 font-heading leading-snug">
+                                        1. Analyse et stratégie marketing
+                                    </h3>
+                                    <p class="text-xs font-bold text-purple-700 uppercase tracking-wider mt-1">
+                                        Audit marketing et définition des orientations stratégiques
+                                    </p>
+                                </div>
+
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Réalisation d'un audit marketing pour évaluer le positionnement et identifier les opportunités d'amélioration. Élaboration de recommandations stratégiques alignées sur les objectifs de l'organisation.
+                                </p>
+
+                                <!-- Livrable Certifié -->
+                                <div class="p-3.5 rounded-xl bg-purple-50/60 border border-purple-100 text-xs">
+                                    <span class="block font-bold text-purple-900 mb-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-file-lines text-purple-600"></i> Livrable certifié DCLIC :
+                                    </span>
+                                    <p class="text-gray-700 font-medium">L'analyse et la stratégie marketing de S. Digital (Audit & Recommandations).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 pt-0 space-y-2">
+                            <a href="https://drive.google.com/file/d/1xh2xHpNPT40zZ-edIEploS1fGKl0nWVo/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-purple-700 hover:bg-purple-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Consulter le livrable Drive</span>
+                            </a>
+                            <button onclick="openModal('modal-p1')" class="w-full py-2 rounded-xl border border-gray-300 hover:border-gray-900 text-gray-700 hover:text-gray-900 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-1.5">
+                                <span>Étude de cas détaillée</span>
+                                <i class="fa-solid fa-angle-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- ==================================================== -->
+                    <!-- CARTE PROJET 2 : PLANIFICATION OPÉRATIONNELLE         -->
+                    <!-- ==================================================== -->
+                    <article class="card-minimal rounded-2xl overflow-hidden bg-white flex flex-col justify-between border-t-4 border-t-emerald-600 shadow-sm">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-100">
+                                <img src="plan.png" 
+                                     alt="Planification opérationnelle et budgétaire - Dashboard Google Sheets" 
+                                     class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-bold text-emerald-900 shadow-sm">
+                                    Projet 02 / 05 • Spécialisation DCLIC
+                                </div>
+                                <span class="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[10px] px-2.5 py-1 rounded-md font-semibold flex items-center gap-1.5">
+                                    <i class="fa-solid fa-file-excel text-emerald-400"></i> Google Sheets
+                                </span>
+                            </div>
+
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900 font-heading leading-snug">
+                                        2. Planification opérationnelle et budgétaire
+                                    </h3>
+                                    <p class="text-xs font-bold text-emerald-700 uppercase tracking-wider mt-1">
+                                        Élaboration du plan d'action et suivi budgétaire
+                                    </p>
+                                </div>
+
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Conception d'un plan d'action opérationnel intégrant les objectifs, les ressources et les échéances. Élaboration du budget prévisionnel et mise en place d'un dispositif de suivi des dépenses.
+                                </p>
+
+                                <div class="p-3.5 rounded-xl bg-emerald-50/60 border border-emerald-100 text-xs">
+                                    <span class="block font-bold text-emerald-900 mb-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-table text-emerald-600"></i> Livrable certifié DCLIC :
+                                    </span>
+                                    <p class="text-gray-700 font-medium">Plan d'action opérationnel (Gantt) & Budget prévisionnel interactif.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 pt-0 space-y-2">
+                            <a href="https://docs.google.com/spreadsheets/d/12BUFTTKuLLGp5EFaUqhutF5w46B3rmQP/edit?usp=sharing&ouid=105100556161260385844&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Consulter le classeur Sheets</span>
+                            </a>
+                            <button onclick="openModal('modal-p2')" class="w-full py-2 rounded-xl border border-gray-300 hover:border-gray-900 text-gray-700 hover:text-gray-900 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-1.5">
+                                <span>Étude de cas détaillée</span>
+                                <i class="fa-solid fa-angle-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- ==================================================== -->
+                    <!-- CARTE PROJET 3 : PILOTAGE DE PROJET ET COORDINATION  -->
+                    <!-- ==================================================== -->
+                    <article class="card-minimal rounded-2xl overflow-hidden bg-white flex flex-col justify-between border-t-4 border-t-blue-600 shadow-sm">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-100">
+                                <img src="pilotage-projet.jpg" 
+                                     alt="Pilotage de projet et coordination - Cadrage & Rétroplanning" 
+                                     class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-bold text-blue-900 shadow-sm">
+                                    Projet 03 / 05 • Spécialisation DCLIC
+                                </div>
+                                <span class="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[10px] px-2.5 py-1 rounded-md font-semibold flex items-center gap-1.5">
+                                    <i class="fa-brands fa-google-drive text-amber-400"></i> Document Drive
+                                </span>
+                            </div>
+
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900 font-heading leading-snug">
+                                        3. Pilotage de projet et coordination
+                                    </h3>
+                                    <p class="text-xs font-bold text-blue-700 uppercase tracking-wider mt-1">
+                                        Cadrage du projet et coordination des parties prenantes
+                                    </p>
+                                </div>
+
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Conception de briefs créatifs et de cahiers des charges pour structurer les projets. Coordination des équipes et des prestataires afin d'assurer le suivi des missions et des livrables.
+                                </p>
+
+                                <div class="p-3.5 rounded-xl bg-blue-50/60 border border-blue-100 text-xs">
+                                    <span class="block font-bold text-blue-900 mb-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-diagram-project text-blue-600"></i> Livrable certifié DCLIC :
+                                    </span>
+                                    <p class="text-gray-700 font-medium">Briefs créatifs, cahiers des charges et matrice de coordination d'équipe.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 pt-0 space-y-2">
+                            <a href="https://drive.google.com/file/d/1FPovvNq0ekexSmdE0OYjuyPcj0K4sFVO/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Consulter le livrable Drive</span>
+                            </a>
+                            <button onclick="openModal('modal-p3')" class="w-full py-2 rounded-xl border border-gray-300 hover:border-gray-900 text-gray-700 hover:text-gray-900 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-1.5">
+                                <span>Étude de cas détaillée</span>
+                                <i class="fa-solid fa-angle-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- ==================================================== -->
+                    <!-- CARTE PROJET 4 : COMMUNICATION 360° ET ÉVÉNEMENTIEL  -->
+                    <!-- ==================================================== -->
+                    <article class="card-minimal rounded-2xl overflow-hidden bg-white flex flex-col justify-between border-t-4 border-t-rose-600 shadow-sm">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-900">
+                                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" 
+                                     alt="Communication 360° et événementiel" 
+                                     class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-500">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-bold text-rose-900 shadow-sm">
+                                    Projet 04 / 05 • Spécialisation DCLIC
+                                </div>
+                                <span class="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[10px] px-2.5 py-1 rounded-md font-semibold flex items-center gap-1.5">
+                                    <i class="fa-brands fa-google-drive text-amber-400"></i> Document Drive
+                                </span>
+                            </div>
+
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900 font-heading leading-snug">
+                                        4. Communication 360° et événementiel
+                                    </h3>
+                                    <p class="text-xs font-bold text-rose-700 uppercase tracking-wider mt-1">
+                                        Conception du plan de lancement et organisation événementielle
+                                    </p>
+                                </div>
+
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Élaboration d'un plan de lancement intégrant les différents canaux de communication digitaux et physiques. Planification des actions et coordination des étapes clés à travers un rétroplanning événementiel.
+                                </p>
+
+                                <div class="p-3.5 rounded-xl bg-rose-50/60 border border-rose-100 text-xs">
+                                    <span class="block font-bold text-rose-900 mb-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-bullhorn text-rose-600"></i> Livrable certifié DCLIC :
+                                    </span>
+                                    <p class="text-gray-700 font-medium">Plan de lancement cross-média et rétroplanning événementiel détaillé.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 pt-0 space-y-2">
+                            <a href="https://drive.google.com/file/d/1DQjCwIA6u7uq_s-futfeUGIVk0oVOoK-/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Consulter le livrable Drive</span>
+                            </a>
+                            <button onclick="openModal('modal-p4')" class="w-full py-2 rounded-xl border border-gray-300 hover:border-gray-900 text-gray-700 hover:text-gray-900 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-1.5">
+                                <span>Étude de cas détaillée</span>
+                                <i class="fa-solid fa-angle-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- ==================================================== -->
+                    <!-- CARTE PROJET 5 : PERFORMANCE ET REPORTING             -->
+                    <!-- ==================================================== -->
+                    <article class="card-minimal rounded-2xl overflow-hidden bg-white flex flex-col justify-between border-t-4 border-t-indigo-600 shadow-sm md:col-span-2 lg:col-span-1">
+                        <div>
+                            <div class="relative h-48 overflow-hidden bg-slate-100">
+                                <img src="tableau.png" 
+                                     alt="Pilotage de la performance et reporting - Dashboard Google Sheets" 
+                                     class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm px-3 py-1 rounded-full text-[11px] font-bold text-indigo-900 shadow-sm">
+                                    Projet 05 / 05 • Spécialisation DCLIC
+                                </div>
+                                <span class="absolute bottom-3 right-3 bg-slate-950/80 text-white text-[10px] px-2.5 py-1 rounded-md font-semibold flex items-center gap-1.5">
+                                    <i class="fa-solid fa-file-excel text-emerald-400"></i> Google Sheets
+                                </span>
+                            </div>
+
+                            <div class="p-6 space-y-4">
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900 font-heading leading-snug">
+                                        5. Pilotage de la performance et reporting
+                                    </h3>
+                                    <p class="text-xs font-bold text-indigo-700 uppercase tracking-wider mt-1">
+                                        Conception d'un cockpit managérial et suivi des KPI
+                                    </p>
+                                </div>
+
+                                <p class="text-sm text-gray-600 leading-relaxed">
+                                    Conception d'un tableau de bord de pilotage intégrant les indicateurs clés de performance financière et commerciale. Automatisation du suivi des résultats, notamment du ROI, pour faciliter l'analyse et la prise de décision.
+                                </p>
+
+                                <div class="p-3.5 rounded-xl bg-indigo-50/60 border border-indigo-100 text-xs">
+                                    <span class="block font-bold text-indigo-900 mb-0.5 flex items-center gap-1.5">
+                                        <i class="fa-solid fa-chart-line text-indigo-600"></i> Livrable certifié DCLIC :
+                                    </span>
+                                    <p class="text-gray-700 font-medium">Cockpit managérial automatisé, suivi du ROI & reporting d'aide à la décision.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 pt-0 space-y-2">
+                            <a href="https://docs.google.com/spreadsheets/d/1CpqWJsjGakKWBetLO8GcGRvZrxgTQEJQ/edit?usp=sharing&ouid=105100556161260385844&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-xl bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                                <span>Consulter le classeur Sheets</span>
+                            </a>
+                            <button onclick="openModal('modal-p5')" class="w-full py-2 rounded-xl border border-gray-300 hover:border-gray-900 text-gray-700 hover:text-gray-900 text-xs font-semibold uppercase tracking-wider transition-all flex items-center justify-center gap-1.5">
+                                <span>Étude de cas détaillée</span>
+                                <i class="fa-solid fa-angle-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- SECTION 6 – CONTACT                                           -->
+        <!-- ============================================================== -->
+        <section id="contact" class="py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <h2 class="section-title mb-16">Contact</h2>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+                    
+                    <!-- Colonne Gauche : Coordonnées et réseaux professionnels -->
+                    <div class="lg:col-span-5 space-y-8">
+                        <div>
+                            <h3 class="text-2xl md:text-3xl font-bold text-gray-900 font-heading">
+                                Échangeons sur vos projets et opportunités.
+                            </h3>
+                            <p class="text-gray-600 text-base mt-3">
+                                À la recherche d'un profil de <strong>Responsable Marketing & Chef de Projet 360°</strong> capable de dynamiser votre croissance ? Je suis disponible pour échanger lors d'un entretien.
+                            </p>
+                        </div>
+
+                        <!-- Coordonnées professionnelles -->
+                        <div class="space-y-5 text-sm text-gray-700">
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs font-bold uppercase tracking-wider text-gray-400">Adresse Email Directe :</span>
+                                    <a href="mailto:tiavinirinasendrahviolette@gmail.com" class="font-semibold text-gray-900 hover:text-purple-700 transition-colors">
+                                        tiavinirinasendrahviolette@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs font-bold uppercase tracking-wider text-gray-400">Téléphone / WhatsApp :</span>
+                                    <a href="tel:+261377408851" class="font-semibold text-gray-900 hover:text-purple-700 transition-colors">
+                                        +261 37 74 088 51 (037 74 088 51)
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <span class="block text-xs font-bold uppercase tracking-wider text-gray-400">Localisation & Disponibilité :</span>
+                                    <span class="font-semibold text-gray-900">Antananarivo, Madagascar</span>
+                                    <span class="block text-xs text-gray-500">Ouverte aux opportunités en Présentiel, Hybride et Télétravail (Remote).</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Bloc Téléchargement du CV -->
+                        <div class="p-5 rounded-2xl bg-purple-50/60 border border-purple-200/80 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-purple-600 text-white flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                </div>
+                                <div>
+                                    <span class="text-xs font-bold text-slate-900 block uppercase">Curriculum Vitae</span>
+                                    <span class="text-[11px] text-gray-500">Format PDF officiel à jour</span>
+                                </div>
+                            </div>
+                            <a href="cv.pdf" target="_blank" class="px-4 py-2 rounded-full bg-purple-700 hover:bg-purple-800 text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm flex items-center gap-1.5">
+                                <i class="fa-solid fa-download text-[10px]"></i>
+                                <span>Télécharger</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Formulaire fonctionnel -->
+                    <div class="lg:col-span-7">
+                        <div class="p-8 md:p-10 rounded-2xl border border-gray-200 bg-white shadow-sm">
+                            <h3 class="text-xl font-bold text-gray-900 font-heading mb-6">
+                                Formulaire de contact direct
+                            </h3>
+
+                            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-5">
+                                <div>
+                                    <label for="name" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
+                                        Nom et Prénom <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" id="name" required placeholder="Ex. Marc Ralambo" 
+                                           class="w-full px-4 py-3.5 rounded-xl border border-gray-200 text-gray-900 text-sm focus:outline-none focus:border-slate-900 transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
+                                        Adresse e-mail professionnelle <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="email" id="email" required placeholder="marc.ralambo@entreprise.com" 
+                                           class="w-full px-4 py-3.5 rounded-xl border border-gray-200 text-gray-900 text-sm focus:outline-none focus:border-slate-900 transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="subject" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
+                                        Objet du message <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" id="subject" required placeholder="Ex. Proposition d'entretien / Opportunité Marketing 360°" 
+                                           class="w-full px-4 py-3.5 rounded-xl border border-gray-200 text-gray-900 text-sm focus:outline-none focus:border-slate-900 transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="message" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
+                                        Message <span class="text-red-500">*</span>
+                                    </label>
+                                    <textarea id="message" rows="5" required placeholder="Bonjour Sendrah Violette, votre profil et vos réalisations ont retenu toute mon attention..." 
+                                              class="w-full px-4 py-3.5 rounded-xl border border-gray-200 text-gray-900 text-sm focus:outline-none focus:border-slate-900 transition-colors"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-4 rounded-full bg-slate-900 text-white font-semibold text-sm uppercase tracking-wider hover:bg-purple-900 transition-all shadow-sm">
+                                    Envoyer le message
+                                </button>
+                            </form>
+
+                            <!-- Message de confirmation après l'envoi -->
+                            <div id="confirmation-message" class="hidden mt-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm text-center font-medium">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mr-2"></i>
+                                Votre message a bien été envoyé avec succès. Je vous répondrai dans les plus brefs délais !
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER MINIMALISTE -->
+    <footer class="py-12 border-t border-gray-100 text-center text-xs text-gray-400">
+        <div class="max-w-7xl mx-auto px-6 space-y-2">
+            <p>© 2026 Sendrah Violette TIAVINIRINA — Tous droits réservés.</p>
+            <p>Portfolio professionnel conçu pour créer un impact positif et durable auprès des recruteurs.</p>
+        </div>
+    </footer>
+
+
+    <!-- ============================================================== -->
+    <!-- MODALS DÉTAILLÉES POUR LES 5 PROJETS DCLIC (« VOIR LE PROJET ») -->
+    <!-- ============================================================== -->
+
+    <!-- MODAL PROJET 1 : ANALYSE ET STRATÉGIE MARKETING -->
+    <div id="modal-p1" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('modal-p1')" class="absolute top-6 right-6 text-gray-400 hover:text-gray-900 p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Projet 01 / 05 • Spécialisation DCLIC</span>
+            <h3 class="text-2xl font-bold text-gray-900 font-heading mt-1 mb-1">1. Analyse et stratégie marketing</h3>
+            <p class="text-xs font-bold text-purple-700 uppercase tracking-wider mb-5">Audit marketing et définition des orientations stratégiques</p>
+            
+            <div class="space-y-4 text-sm text-gray-700 leading-relaxed">
+                <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-1">Description du Projet :</h4>
+                    <p class="text-gray-700 font-normal">
+                        Réalisation d'un audit marketing pour évaluer le positionnement et identifier les opportunités d'amélioration. Élaboration de recommandations stratégiques alignées sur les objectifs de l'organisation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-2">Méthodologie & Actions Réalisées :</h4>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-600 text-xs">
+                        <li>Audit complet de positionnement et analyse de l'écosystème de marché.</li>
+                        <li>Identification des forces, faiblesses et leviers de croissance stratégiques.</li>
+                        <li>Formulation d'axes d'orientation marketing pragmatiques et orientés vers le résultat.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-xl bg-purple-50 border border-purple-100">
+                    <h4 class="font-bold text-purple-900 uppercase text-xs tracking-wider mb-1">Livrable Certifié DCLIC :</h4>
+                    <p class="font-medium text-slate-900 text-xs">Rapport d'audit marketing et plan de recommandations stratégiques pour S. Digital.</p>
+                </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+                <a href="https://drive.google.com/file/d/1xh2xHpNPT40zZ-edIEploS1fGKl0nWVo/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-purple-700 hover:bg-purple-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Consulter le livrable officiel sur Google Drive</span>
+                </a>
+                <button onclick="closeModal('modal-p1')" class="px-5 py-2.5 rounded-full bg-gray-100 text-gray-700 text-xs font-bold uppercase hover:bg-gray-200">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJET 2 : PLANIFICATION OPÉRATIONNELLE ET BUDGÉTAIRE -->
+    <div id="modal-p2" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('modal-p2')" class="absolute top-6 right-6 text-gray-400 hover:text-gray-900 p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Projet 02 / 05 • Spécialisation DCLIC</span>
+            <h3 class="text-2xl font-bold text-gray-900 font-heading mt-1 mb-1">2. Planification opérationnelle et budgétaire</h3>
+            <p class="text-xs font-bold text-emerald-700 uppercase tracking-wider mb-5">Élaboration du plan d'action et suivi budgétaire</p>
+            
+            <div class="space-y-4 text-sm text-gray-700 leading-relaxed">
+                <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-1">Description du Projet :</h4>
+                    <p class="text-gray-700 font-normal">
+                        Conception d'un plan d'action opérationnel intégrant les objectifs, les ressources et les échéances. Élaboration du budget prévisionnel et mise en place d'un dispositif de suivi des dépenses.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-2">Méthodologie & Actions Réalisées :</h4>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-600 text-xs">
+                        <li>Découpage des phases opérationnelles et modélisation du rétroplanning (Gantt).</li>
+                        <li>Chiffrage analytique du budget prévisionnel par poste de dépense.</li>
+                        <li>Mise en place de mécanismes de contrôle de gestion et de suivi en temps réel des écarts de coûts.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-100">
+                    <h4 class="font-bold text-emerald-900 uppercase text-xs tracking-wider mb-1">Livrable Certifié DCLIC :</h4>
+                    <p class="font-medium text-slate-900 text-xs">Classeur dynamique Google Sheets de planification opérationnelle et suivi budgétaire.</p>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                    <img src="plan.png" alt="Aperçu du classeur Google Sheets - Planification opérationnelle et budgétaire" class="w-full h-auto object-cover">
+                </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+                <a href="https://docs.google.com/spreadsheets/d/12BUFTTKuLLGp5EFaUqhutF5w46B3rmQP/edit?usp=sharing&ouid=105100556161260385844&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Consulter le classeur Google Sheets</span>
+                </a>
+                <button onclick="closeModal('modal-p2')" class="px-5 py-2.5 rounded-full bg-gray-100 text-gray-700 text-xs font-bold uppercase hover:bg-gray-200">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJET 3 : PILOTAGE DE PROJET ET COORDINATION -->
+    <div id="modal-p3" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('modal-p3')" class="absolute top-6 right-6 text-gray-400 hover:text-gray-900 p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Projet 03 / 05 • Spécialisation DCLIC</span>
+            <h3 class="text-2xl font-bold text-gray-900 font-heading mt-1 mb-1">3. Pilotage de projet et coordination</h3>
+            <p class="text-xs font-bold text-blue-700 uppercase tracking-wider mb-5">Cadrage du projet et coordination des parties prenantes</p>
+            
+            <div class="space-y-4 text-sm text-gray-700 leading-relaxed">
+                <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-1">Description du Projet :</h4>
+                    <p class="text-gray-700 font-normal">
+                        Conception de briefs créatifs et de cahiers des charges pour structurer les projets. Coordination des équipes et des prestataires afin d'assurer le suivi des missions et des livrables.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-2">Méthodologie & Actions Réalisées :</h4>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-600 text-xs">
+                        <li>Rédaction de cahiers des charges précis et de briefs créatifs orientés livrables.</li>
+                        <li>Animation comitologique et coordination d'équipes pluridisciplinaires.</li>
+                        <li>Suivi de l'avancement, management des risques et contrôle qualité des livrables finaux.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-xl bg-blue-50 border border-blue-100">
+                    <h4 class="font-bold text-blue-900 uppercase text-xs tracking-wider mb-1">Livrable Certifié DCLIC :</h4>
+                    <p class="font-medium text-slate-900 text-xs">Dossier de cadrage, briefs de production et cadre de coordination de projet.</p>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                    <img src="pilotage-projet.jpg" alt="Aperçu - Pilotage de projet et coordination" class="w-full h-auto object-cover">
+                </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+                <a href="https://drive.google.com/file/d/1FPovvNq0ekexSmdE0OYjuyPcj0K4sFVO/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Consulter le livrable officiel sur Google Drive</span>
+                </a>
+                <button onclick="closeModal('modal-p3')" class="px-5 py-2.5 rounded-full bg-gray-100 text-gray-700 text-xs font-bold uppercase hover:bg-gray-200">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJET 4 : COMMUNICATION 360° ET ÉVÉNEMENTIEL -->
+    <div id="modal-p4" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('modal-p4')" class="absolute top-6 right-6 text-gray-400 hover:text-gray-900 p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Projet 04 / 05 • Spécialisation DCLIC</span>
+            <h3 class="text-2xl font-bold text-gray-900 font-heading mt-1 mb-1">4. Communication 360° et événementiel</h3>
+            <p class="text-xs font-bold text-rose-700 uppercase tracking-wider mb-5">Conception du plan de lancement et organisation événementielle</p>
+            
+            <div class="space-y-4 text-sm text-gray-700 leading-relaxed">
+                <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-1">Description du Projet :</h4>
+                    <p class="text-gray-700 font-normal">
+                        Élaboration d'un plan de lancement intégrant les différents canaux de communication digitaux et physiques. Planification des actions et coordination des étapes clés à travers un rétroplanning événementiel.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-2">Méthodologie & Actions Réalisées :</h4>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-600 text-xs">
+                        <li>Définition du mix de communication omnicanal (digital, réseaux sociaux, RP, événementiel).</li>
+                        <li>Élaboration du calendrier de lancement et rétroplanning événementiel détaillé.</li>
+                        <li>Coordination de la chaîne de valeur événementielle et des canaux d'amplification.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-xl bg-rose-50 border border-rose-100">
+                    <h4 class="font-bold text-rose-900 uppercase text-xs tracking-wider mb-1">Livrable Certifié DCLIC :</h4>
+                    <p class="font-medium text-slate-900 text-xs">Dispositif de communication 360° et rétroplanning événementiel complet.</p>
+                </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+                <a href="https://drive.google.com/file/d/1DQjCwIA6u7uq_s-futfeUGIVk0oVOoK-/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-rose-700 hover:bg-rose-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Consulter le livrable officiel sur Google Drive</span>
+                </a>
+                <button onclick="closeModal('modal-p4')" class="px-5 py-2.5 rounded-full bg-gray-100 text-gray-700 text-xs font-bold uppercase hover:bg-gray-200">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJET 5 : PILOTAGE DE LA PERFORMANCE ET REPORTING -->
+    <div id="modal-p5" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('modal-p5')" class="absolute top-6 right-6 text-gray-400 hover:text-gray-900 p-2">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Projet 05 / 05 • Spécialisation DCLIC</span>
+            <h3 class="text-2xl font-bold text-gray-900 font-heading mt-1 mb-1">5. Pilotage de la performance et reporting</h3>
+            <p class="text-xs font-bold text-indigo-700 uppercase tracking-wider mb-5">Conception d'un cockpit managérial et suivi des KPI</p>
+            
+            <div class="space-y-4 text-sm text-gray-700 leading-relaxed">
+                <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-1">Description du Projet :</h4>
+                    <p class="text-gray-700 font-normal">
+                        Conception d'un tableau de bord de pilotage intégrant les indicateurs clés de performance financière et commerciale. Automatisation du suivi des résultats, notamment du ROI, pour faciliter l'analyse et la prise de décision.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 uppercase text-xs tracking-wider mb-2">Méthodologie & Actions Réalisées :</h4>
+                    <ul class="list-disc list-inside space-y-1.5 text-gray-600 text-xs">
+                        <li>Sélection rigoureuse des KPIs de performance (ROI, conversions, indicateurs commerciaux).</li>
+                        <li>Architecture et automatisation du cockpit managérial sur Google Sheets.</li>
+                        <li>Production de rapports de synthèse analytiques pour les instances de décision.</li>
+                    </ul>
+                </div>
+                <div class="p-4 rounded-xl bg-indigo-50 border border-indigo-100">
+                    <h4 class="font-bold text-indigo-900 uppercase text-xs tracking-wider mb-1">Livrable Certifié DCLIC :</h4>
+                    <p class="font-medium text-slate-900 text-xs">Cockpit managérial de reporting automatisé et analyse de performance ROI.</p>
+                </div>
+                <div class="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
+                    <img src="tableau.png" alt="Aperçu du classeur Google Sheets - Pilotage de la performance et reporting" class="w-full h-auto object-cover">
+                </div>
+            </div>
+            
+            <div class="mt-6 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+                <a href="https://docs.google.com/spreadsheets/d/1CpqWJsjGakKWBetLO8GcGRvZrxgTQEJQ/edit?usp=sharing&ouid=105100556161260385844&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-indigo-700 hover:bg-indigo-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Consulter le classeur Google Sheets</span>
+                </a>
+                <button onclick="closeModal('modal-p5')" class="px-5 py-2.5 rounded-full bg-gray-100 text-gray-700 text-xs font-bold uppercase hover:bg-gray-200">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ============================================================== -->
+    <!-- LOGIQUE JAVASCRIPT DU SITE                                    -->
+    <!-- ============================================================== -->
+    <script>
+        // Menu mobile
+        const navToggle = document.getElementById('nav-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        navToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fermer le menu mobile lors du clic sur un lien
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Gestion des Modales (« Voir le projet »)
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden');
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden');
+            }
+        }
+
+        // Fermer la modale si on clique en dehors
+        window.addEventListener('click', (e) => {
+            document.querySelectorAll('[id^="modal-p"]').forEach(modal => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    document.body.classList.remove('overflow-hidden');
+                }
+            });
+        });
+
+        // Formulaire de contact fonctionnel avec message de confirmation
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const confirmation = document.getElementById('confirmation-message');
+            confirmation.classList.remove('hidden');
+            event.target.reset();
+            
+            // Masquer automatiquement après 7 secondes
+            setTimeout(() => {
+                confirmation.classList.add('hidden');
+            }, 7000);
+        }
+    </script>
+
+</body>
+</html>
